@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no"
+    />
+    <meta name="theme-color" content="#0b0a22" />
+    <title>MEMORIA</title>
+    <link rel="icon" href="/favicon.svg" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body data-an="full">
+    <canvas id="bg"></canvas>
+    <div id="banner"></div>
+    <div id="toast"></div>
+    <div id="fx"></div>
+
+    <section class="screen on" id="home">
+      <div class="w">
+        <div class="row">
+          <div class="logo">MEMORIA</div>
+          <div class="chips">
+            <button id="bSt" aria-label="Statistics">📊</button
+            ><button id="bRw" aria-label="Rewards">🏅</button
+            ><button id="bSe" aria-label="Settings">⚙️</button>
+          </div>
+        </div>
+        <div class="gl">
+          <div class="row">
+            <b>Level <span id="lv"></span></b
+            ><span>🪙 <span id="coins"></span> &nbsp;🔥 <span id="ds"></span> day streak</span>
+          </div>
+          <div class="bar"><i id="xpb"></i></div>
+          <div class="row"><small id="xpt"></small><small id="bestT"></small></div>
+        </div>
+        <button class="gl dly" id="dly"></button>
+        <div class="gl">
+          <div class="modes" id="modes"></div>
+          <p id="mdesc" style="margin: 10px 0 6px"></p>
+          <div class="chips" id="diffs"></div>
+        </div>
+        <div class="row">
+          <button class="pri" id="play">Play</button
+          ><button id="cont" style="padding: 15px">Continue</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="game">
+      <div class="w">
+        <div class="hud">
+          <div class="pill"><small>Level</small><b id="vL"></b></div>
+          <div class="pill"><small>Score</small><b id="vS"></b></div>
+          <div class="pill" id="pT"><small>Time</small><b id="vT"></b></div>
+          <div class="pill" id="pM"><small>Moves</small><b id="vM"></b></div>
+          <div class="pill" id="pH"><small>Lives</small><b id="vH" style="color: #ff5470"></b></div>
+          <div class="pill" id="pC"><small>Combo</small><b id="vC"></b></div>
+          <button id="pause" aria-label="Pause">⏸</button>
+        </div>
+        <div class="bar" style="margin: 0"><i id="pb"></i></div>
+        <div id="bw"><div id="bd"></div></div>
+      </div>
+    </section>
+
+    <section class="screen" id="res"></section>
+
+    <section class="screen" id="stats">
+      <div class="w">
+        <h2>Statistics</h2>
+        <div class="grid" id="sg"></div>
+        <button id="stB">Back</button>
+      </div>
+    </section>
+    <section class="screen" id="rewards">
+      <div class="w">
+        <h2>Rewards</h2>
+        <div id="rl" style="display: flex; flex-direction: column; gap: 8px"></div>
+        <button id="rwB">Back</button>
+      </div>
+    </section>
+    <section class="screen" id="settings">
+      <div class="w">
+        <h2>Settings</h2>
+        <div class="gl" id="sl" style="display: flex; flex-direction: column; gap: 10px"></div>
+        <button id="fs">Toggle fullscreen</button
+        ><button id="rs" style="border-color: #ff5470">Reset all progress</button
+        ><button id="seB">Back</button>
+      </div>
+    </section>
+
+    <div class="ov" id="po">
+      <div class="gl w" style="max-width: 320px; text-align: center">
+        <h2>Paused</h2>
+        <button class="pri" id="rsm">Resume</button><button id="rst">Restart</button
+        ><button id="qt">Quit to home</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

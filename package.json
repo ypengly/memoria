@@ -1,0 +1,1 @@
+{"name":"memoria","private":true,"version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview","test":"vitest run","format":"prettier --write src tests"},"devDependencies":{"jsdom":"^25.0.0","prettier":"^3.3.0","vite":"^5.4.0","vitest":"^2.1.0"}}
